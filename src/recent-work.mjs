@@ -4,6 +4,24 @@
 export const recentPapers = [
   [
     2026,
+    "Jing Li, Yanwei Zhou, Siyu He, Zirui Qiao, Tianqing Zhu and Mingwu Zhang",
+    "Leakage-resilient Cloud Data Auditing with Efficient Permission Transfer and Error Localization for Secure Cloud Storage Services",
+    "IEEE Transactions on Cloud Computing",
+    "PrePrints pp. 1-17",
+    "https://doi.org/10.1109/TCC.2026.3759303",
+    ""
+  ],
+  [
+    2026,
+    "Yanwei Zhou, Yasi Zhu, Zirui Qiao, Wei Deng, Bo Yang, Mingwu Zhang, Tianqing Zhu",
+    "Efficient identity authentication services: an inner product-based one-to-many authentication and key agreement protocol for VANETs",
+    "IEEE Transactions on Vehicular Technology",
+    "pp. 1-14",
+    "https://doi.org/10.1109/TVT.2026.3748878",
+    ""
+  ],
+  [
+    2026,
     "Mingwu Zhang, Chenguang Liu, Yudi Zhang",
     "Dynamic deep packet inspection for secure middlebox on encrypted traffic with forward privacy",
     "ICICS 2026",
@@ -193,15 +211,6 @@ export const recentPapers = [
   ]
 ];
 export const preprints = [
-  [
-    2026,
-    "Yanwei Zhou, Yasi Zhu, Zirui Qiao, Wei Deng, Bo Yang, Mingwu Zhang",
-    "Efficient identity authentication services: an inner product-based one-to-many authentication and key agreement protocol for VANETs",
-    "IEEE Transactions on Vehicular Technology",
-    "doi: 10.1109/TVT.2026.3748878",
-    "https://doi.org/10.1109/TVT.2026.3748878",
-    "Accepted; available online first."
-  ],
   [
     2026,
     "Yilin Liu, Yu Chen and Mingwu Zhang",
