@@ -168,7 +168,26 @@ export const members = [
 <h2>Selected Projects</h2><ul><li>Hubei Provincial Natural Science Foundation general project (2023AFB951): key techniques for leakage-resilient homomorphic secret sharing, 2023–2025.</li><li>Hubei Provincial Department of Education project: security of trustworthy federated learning in smart healthcare, 2024–2026.</li></ul>`,
  },
  { slug: 'yuzhu-wang', name: 'Yuzhu Wang', role: 'Lecturer, Ph.D.', focus: 'Profile to be added', photo: '/assets/teachers/yuzhu-wang.jpg', placeholder: true },
- { slug: 'yu-chen', name: 'Yu Chen', role: 'Lecturer, Ph.D.', focus: 'Profile to be added', photo: '/assets/teachers/yu-chen.jpg', placeholder: true, link: 'https://sites.google.com/view/yuchen-net/' }
+ {
+  slug: 'yu-chen', name: 'Yu Chen', role: 'Lecturer, Ph.D.',
+  focus: 'Public-key cryptography, fully homomorphic encryption, privacy-preserving computation',
+  photo: '/assets/teachers/yu-chen.jpg', contact: 'yuchen25@hbut.edu.cn',
+  bio: `<p><strong>Dr. Yu Chen</strong> is a Lecturer at the School of Computer Science and Artificial Intelligence, Hubei University of Technology. He received his Ph.D. in cyberspace security from the National University of Defense Technology in 2025, and his B.Eng. (2018) and M.Eng. (2021) in computer science from Hubei University of Technology. His research has appeared in ESORICS, CIKM, and IEEE TIFS/TDSC/TSC, and he has been granted more than ten invention patents.</p>
+<p>His main research interest is public-key cryptographic applications, with a recent focus on fully homomorphic encryption and its applications to privacy-preserving computation. The group regularly recruits Master's and Ph.D. students in information security; students with a strong background in mathematical logic or programming are welcome to contact him.</p>
+<div class="publication-year"><h2>Publications</h2><ul>
+<li class="paper"><div class="paper-title">Secure optimization with asynchronous structured skyline predicates under vertical data federation.</div><div class="paper-authors">Y Chen, R Chen, S Fu, M Zhang, Y Yang</div><div class="paper-venue"><em>IEEE Transactions on Information Forensics and Security</em>, 2026</div></li>
+<li class="paper"><div class="paper-title">Secure optimization with preferred skyline predicate on incomplete data.</div><div class="paper-authors">Y Chen, R Chen, S Fu, X Huang, M Zhang, Y Yang</div><div class="paper-venue"><em>IEEE Transactions on Services Computing</em>, 2025</div></li>
+<li class="paper"><div class="paper-title">Honest-majority maliciously secure skyline queries on outsourced data.</div><div class="paper-authors">Y Chen, L Liu, R Chen, S Fu, Y Yang</div><div class="paper-venue">CIKM, 2024</div></li>
+<li class="paper"><div class="paper-title">Speedy privacy-preserving skyline queries on outsourced data.</div><div class="paper-authors">Y Chen, L Liu, R Chen, S Fu, Y Yang, J Shi, L He</div><div class="paper-venue">ESORICS, 2024</div></li>
+<li class="paper"><div class="paper-title">Decision tree evaluation on sensitive datasets for secure e-healthcare systems.</div><div class="paper-authors">M Zhang, Y Chen, W Susilo</div><div class="paper-venue"><em>IEEE Transactions on Dependable and Secure Computing</em>, 2023</div></li>
+<li class="paper"><div class="paper-title">PP-OCQ: A distributed privacy-preserving optimal closeness query scheme for social networks.</div><div class="paper-authors">Y Chen, H Ku, M Zhang</div><div class="paper-venue"><em>Computer Standards and Interfaces</em>, 2021</div></li>
+<li class="paper"><div class="paper-title">A privacy-preserving optimization of neighborhood-based recommendation for medical-aided diagnosis and treatment.</div><div class="paper-authors">M Zhang, Y Chen, J Lin</div><div class="paper-venue"><em>IEEE Internet of Things Journal</em>, 2021</div></li>
+<li class="paper"><div class="paper-title">PPO-DFK: A privacy-preserving optimization of distributed fractional knapsack with application in secure footballer configurations.</div><div class="paper-authors">M Zhang, Y Chen, Z Xia, et al.</div><div class="paper-venue"><em>IEEE Systems Journal</em>, 2021</div></li>
+<li class="paper"><div class="paper-title">SE-PPFM: A searchable encryption scheme supporting privacy-preserving fuzzy multi-keyword in cloud systems.</div><div class="paper-authors">M Zhang, Y Chen, J Huang</div><div class="paper-venue"><em>IEEE Systems Journal</em>, 2021</div></li>
+<li class="paper"><div class="paper-title">PPO-CPQ: A privacy-preserving optimization of clinical pathway query for e-healthcare systems.</div><div class="paper-authors">M Zhang, Y Chen, W Susilo</div><div class="paper-venue"><em>IEEE Internet of Things Journal</em>, 2020</div></li>
+</ul></div>
+<h2>Research Grants</h2><ul><li>Hubei Provincial Natural Science Foundation of China, No. 2026AFB426 (principal investigator).</li><li>Hubei Provincial Department of Education, No. Q20251409 (principal investigator).</li></ul>`
+ }
 ];
 export const memberPaths = members.filter(m => !m.link).map(m => `staff/${m.slug}`);
 export function memberPages() {
